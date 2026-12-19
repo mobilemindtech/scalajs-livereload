@@ -10,7 +10,7 @@ sbt new mobilemindtech/pagereload4s.g8
 
 ```sbt
 resolvers += ("Mobile Mind" at "https://raw.githubusercontent.com/mobilemindtech/m2/master")
-addSbtPlugin("br.com.mobilemind" % "pagereload4s" % "0.4.0")
+addSbtPlugin("br.com.mobilemind" % "pagereload4s" % "0.4.1")
 ```
 
 ## Options
@@ -77,7 +77,7 @@ Add the script in your HTML page:
 ### plugins.sbt
 
 ```sbt
-addSbtPlugin("br.com.mobilemind" % "pagereload4s" % "0.4.0")
+addSbtPlugin("br.com.mobilemind" % "pagereload4s" % "0.4.1")
 ```
 
 ### Public folder

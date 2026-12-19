@@ -12,7 +12,8 @@ import scala.language.postfixOps
 
 object CopyJSPlugin extends AutoPlugin {
   override def requires = ScalaJSPlugin
-  override def trigger = allRequirements
+  // only with enablePlugins(CopyJSPlugin): it needs copyJSToPath
+  override def trigger = noTrigger
 
   object autoImport {
     val copyJSToPath = SettingKey[File]("copyJSToPath", "Path to copy")
